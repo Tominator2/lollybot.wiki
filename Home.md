@@ -1,6 +1,6 @@
 ![Lollybot Logo](https://cloud.githubusercontent.com/assets/4344677/7550075/8876581c-f67d-11e4-8558-73bf90079fd1.png)
 
-Using the Telemetry and Control Software
+Using the HTML5 + JavaScript Telemetry & Control Software
 ========================================
 
 In these pages you will find some more information about installing/running the software and programming Lollybot.
