@@ -31,11 +31,11 @@ If all is well it should report the version number to you.
 Next we need to install the additional packages that Node.js needs
 using the Node Package Manager 'npm'.  Packages are installed locally
 by default (although there is a gloabl option) so you should change
-into the 'lollybot/' directory (download the Lollybot source and unzip it if you haven't already):
+into the 'lollybot/' directory ([download the Lollybot source](https://github.com/Tominator2/lollybot/releases/latest) and unzip it if you haven't already):
 
 ```
 wget https://github.com/Tominator2/lollybot/archive/v0.2.1.zip
-gunzip lollybot-v0.2.1.zip
+gunzip v0.2.1.zip
 cd lollybot/
 npm install commander
 npm install socket.io
