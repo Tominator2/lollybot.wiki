@@ -25,7 +25,7 @@ There are three main ways to add your own code to control Lollybot. You can add 
   1. when one of Lollybot's buttons is pressed, or
   1. when Lollybot's thumbsticks (which are usually wired to sensors) "move".
 
-To add your own code you will need to <a href='http://code.google.com/p/lollybot/downloads/list'>download Lollybot's control and telemetry software</a> and modify the '[lollybot-control.js](https://github.com/Tominator2/lollybot/blob/master/%20lollybot/scripts/lollybot-control.js)' JavaScript file which is in the 'scripts/' directory.
+To add your own code you will need to [download Lollybot's control and telemetry software](https://github.com/Tominator2/lollybot/releases/latest) and modify the '[lollybot-control.js](https://github.com/Tominator2/lollybot/blob/master/%20lollybot/scripts/lollybot-control.js)' JavaScript file which is in the '[scripts/](https://github.com/Tominator2/lollybot/tree/master/%20lollybot/scripts)' directory.
 
 ## 1. Adding Code That Runs When You Press the "Start" Button ##
 
